@@ -1,0 +1,214 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #100810;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 20px 90px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.page.active {
+    display: flex;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%, #65204455, transparent 35%),
+        radial-gradient(circle at 80% 80%, #a52b4e33, transparent 35%),
+        linear-gradient(135deg, #100810, #24101f, #100810);
+    z-index: -1;
+}
+
+.welcome {
+    text-align: center;
+    max-width: 600px;
+}
+
+.heart {
+    color: #ff477e;
+    font-size: 85px;
+    animation: heartbeat 1.5s infinite;
+    text-shadow: 0 0 35px #ff477e;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.small {
+    color: #ff8bad;
+    letter-spacing: 4px;
+    font-size: 10px;
+    margin: 20px 0;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+h1 span {
+    font-family: 'Great Vibes', cursive;
+    color: #ff7198;
+    font-size: 1.3em;
+}
+
+.subtitle {
+    color: #d5c1ce;
+    margin: 25px auto;
+    line-height: 1.8;
+    max-width: 420px;
+    font-size: 14px;
+}
+
+.year {
+    font-size: 65px;
+    font-weight: 700;
+    letter-spacing: 12px;
+    color: transparent;
+    -webkit-text-stroke: 1px #ff7198;
+    margin: 30px 0;
+}
+
+button {
+    border: 1px solid #ff7198;
+    background: #ff477e;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 40px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #ff477e55;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff7198;
+    transform: scale(1.05);
+}
+
+.bottom-text {
+    color: #987e8c;
+    font-size: 11px;
+    margin-top: 35px;
+}
+
+.letter-container {
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.letter-heart {
+    color: #ff477e;
+    font-size: 45px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.letter-container h1 {
+    font-family: 'Great Vibes', cursive;
+    color: #ff7198;
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+.letter {
+    text-align: left;
+    white-space: pre-line;
+    line-height: 2;
+    color: #e8dce4;
+    font-size: 14px;
+    background: #ffffff09;
+    border: 1px solid #ff719833;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.letter strong {
+    color: #ff8bad;
+}
+
+.ending {
+    margin: 55px 0 35px;
+}
+
+.big-heart {
+    font-size: 65px;
+    color: #ff477e;
+    text-shadow: 0 0 30px #ff477e;
+    animation: heartbeat 1.5s infinite;
+}
+
+.ending h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 37px;
+    color: #ff8bad;
+    margin: 15px 0;
+}
+
+.ending p {
+    color: #cbb5c3;
+    font-size: 13px;
+}
+
+.ending h3 {
+    color: #ff7198;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+#musicButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+    padding: 12px 20px;
+    font-size: 12px;
+    background: #351323;
+}
+
+@media (max-width: 500px) {
+    .letter {
+        padding: 20px;
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .letter-container h1 {
+        font-size: 45px;
+    }
+
+    .year {
+        font-size: 50px;
+    }
+}
